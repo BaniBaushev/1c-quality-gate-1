@@ -1,7 +1,7 @@
 {
   "_comment": "Закреплённая версия сервера справки платформы и контрольные суммы его архивов. Плагин качает файл с релизов автора (не зеркалит) и проверяет SHA-256 до распаковки. Обновление версии: `node tools/runtime-bump.mjs --engine platform-context --apply`; имена архивов собираются из assetTemplate и dirTemplate (с 0.21 версии в имени нет — шаблон совпадает с именем), суммы и размеры берутся из GitHub API релиза (поле digest у каждого asset).",
   "engine": "bsl-context",
-  "version": "0.22.0",
+  "version": "0.26.1",
   "repo": "Regsorm/bsl-context",
   "urlTemplate": "https://github.com/{repo}/releases/download/v{version}/{asset}",
   "binary": "bsl-context-rs",
@@ -11,24 +11,24 @@
       "dirTemplate": "bsl-context-windows-x64",
       "asset": "bsl-context-windows-x64.zip",
       "dir": "bsl-context-windows-x64",
-      "sha256": "7ad00c0e69016c4dbccd52cd4d4fca4193052036fdcc851fa63b723f3cf48aca",
-      "size": 6317358
+      "sha256": "4de8c5840c0fb1385f5fe9baf9895c27e77f2ec8b4ee306c4be5f91275cd4308",
+      "size": 6694911
     },
     "linux-x64": {
       "assetTemplate": "bsl-context-linux-x64.tar.gz",
       "dirTemplate": "bsl-context-linux-x64",
       "asset": "bsl-context-linux-x64.tar.gz",
       "dir": "bsl-context-linux-x64",
-      "sha256": "daa2cfac93250b9442efe9aa9c6af260eb806fdd5d9ca5dcc9c49d667d7e49b9",
-      "size": 6360392
+      "sha256": "d109218b0f75cb0f2086ab47d35ff1c84e3b9321e1f19a26d7c69aac7d7c5386",
+      "size": 6841162
     },
     "darwin-arm64": {
       "assetTemplate": "bsl-context-macos-arm64.tar.gz",
       "dirTemplate": "bsl-context-macos-arm64",
       "asset": "bsl-context-macos-arm64.tar.gz",
       "dir": "bsl-context-macos-arm64",
-      "sha256": "651acbdc13c55316636425f4b68021366366050d0a836f90c7a8cdfc861ffad6",
-      "size": 5591703
+      "sha256": "373ef68479a79d0705497224cedd7bc680ff6ec0454cbeaff0be43297ebc4c62",
+      "size": 5967961
     }
   }
 }
